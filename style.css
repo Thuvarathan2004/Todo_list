@@ -1,0 +1,128 @@
+:root {
+    --bg: #f4f6fb;
+    --card: #ffffff;
+    --text: #333;
+  }
+  
+  body.dark {
+    --bg: #1e1e2f;
+    --card: #2a2a40;
+    --text: #fff;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  
+  /* Layout */
+  .app {
+    display: flex;
+    height: 100vh;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 250px;
+    background: #6c63ff;
+    color: white;
+    padding: 20px;
+  }
+  
+  .sidebar h2 {
+    margin-bottom: 20px;
+  }
+  
+  #theme-toggle {
+    background: white;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  /* Progress */
+  .progress-box {
+    margin-top: 20px;
+  }
+  
+  .progress-bar {
+    background: rgba(255,255,255,0.3);
+    height: 10px;
+    border-radius: 10px;
+  }
+  
+  #progress {
+    height: 10px;
+    background: #00e676;
+    width: 0%;
+    border-radius: 10px;
+  }
+  
+  /* Main */
+  .main {
+    flex: 1;
+    padding: 20px;
+  }
+  
+  /* Form */
+  form {
+    display: flex;
+    gap: 10px;
+  }
+  
+  input, select, button {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+  }
+  
+  button {
+    background: #6c63ff;
+    color: white;
+    cursor: pointer;
+  }
+  
+  /* Filters */
+  .filters {
+    margin: 15px 0;
+  }
+  
+  .filters button {
+    margin-right: 5px;
+  }
+  
+  .filters .active {
+    background: #00c9a7;
+  }
+  
+  /* Tasks */
+  li {
+    background: var(--card);
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+  }
+  
+  li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
+  
+  /* Category badge */
+  .badge {
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-left: 10px;
+  }
+  
+  .Work { background: #ff9800; }
+  .Study { background: #2196f3; }
+  .Personal { background: #4caf50; }

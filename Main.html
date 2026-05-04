@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pro Todo Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>TaskFlow</h2>
+    <button id="theme-toggle">🌙</button>
+
+    <div class="progress-box">
+      <p>Progress</p>
+      <div class="progress-bar">
+        <div id="progress"></div>
+      </div>
+      <span id="progress-text">0%</span>
+    </div>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+    <h1>My Tasks</h1>
+
+    <form id="form">
+      <input type="text" id="task-input" placeholder="New task..." required>
+
+      <select id="category">
+        <option value="Work">Work</option>
+        <option value="Study">Study</option>
+        <option value="Personal">Personal</option>
+      </select>
+
+      <button>Add</button>
+    </form>
+
+    <div class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="pending">Pending</button>
+      <button data-filter="completed">Done</button>
+    </div>
+
+    <ul id="task-list"></ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
